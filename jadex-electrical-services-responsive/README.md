@@ -1,36 +1,22 @@
-# Jadex Electrical Services
+# JADEX Electrical Services Website
 
-A responsive, multi-page website prototype for Jadex Electrical Services, an electrical services business established on 21 March 2024.
-
-## Purpose
-The website introduces the business, explains its electrical services, and gives visitors a way to send an enquiry. This is a front-end coursework prototype; the contact form does not send or store messages yet.
+Responsive four-page static website for JADEX Electrical Services.
 
 ## Pages
 - `index.html` — Home
-- `about.html` — About the business
-- `services.html` — Services offered
-- `contact.html` — Contact details and enquiry form
+- `about.html` — About
+- `services.html` — Services
+- `contact.html` — Contact and enquiry form
 
-## Project structure
-```text
-jadex-electrical-services-responsive/
-├── index.html
-├── about.html
-├── services.html
-├── contact.html
-├── README.md
-├── .gitignore
-├── css/
-│   └── style.css
-└── images/
-    └── electrical-illustration.svg
-```
+## Business details
+- Location: Kampala, Uganda
+- Email: musisigerald66@gmail.com
+- Phones: +256 756 503061 / +256 792 504623
 
 ## Run locally
-Open `index.html` in a web browser. Use the navigation menu to visit the other pages.
+Open `index.html` in a browser, or use the VS Code Live Server extension.
 
-## Responsive design
-The stylesheet follows a mobile-first approach. It uses flexible layouts, responsive spacing and typography, a collapsible mobile navigation menu, and media queries for wider screens. Images are constrained to their containers, and keyboard focus styles are visible.
+The contact form validates the fields and opens the visitor's email application using a `mailto:` link. It does not submit to a server.
 
-## Testing checklist
-Check the site at 390px wide and 1366px wide. Visit all four pages, open and use the mobile navigation, tab through links and form fields, and confirm that no horizontal scrolling appears. The contact form is a visual prototype and needs a backend or form service to deliver messages.
+## GitHub Pages
+This is a static site and can be published from a repository folder using GitHub Pages. Ensure the publishing source points to the folder containing `index.html`.
